@@ -1,0 +1,41 @@
+{
+	"editors": [
+		{
+			"type": "form",
+			"id": 266,
+			"formName": "Home"
+		},
+		{
+			"type": "method",
+			"id": 2147483643,
+			"codeDescriptor": {
+				"type": 2,
+				"formName": "Home",
+				"objectName": "Button",
+				"methodPath": "/SOURCES/Forms/Home/ObjectMethods/Button.4dm"
+			}
+		},
+		{
+			"type": "method",
+			"id": 2147483644,
+			"codeDescriptor": {
+				"type": 2,
+				"formName": "Home",
+				"objectName": "warehouseDetails",
+				"methodPath": "/SOURCES/Forms/Home/ObjectMethods/warehouseDetails.4dm"
+			}
+		},
+		{
+			"type": "method",
+			"id": 2147483646,
+			"codeDescriptor": {
+				"type": 3,
+				"formName": "Home",
+				"methodPath": "/SOURCES/Forms/Home/method.4dm"
+			}
+		},
+		{
+			"type": "explorer"
+		}
+	]
+}

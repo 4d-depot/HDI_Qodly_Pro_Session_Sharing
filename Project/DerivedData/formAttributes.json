@@ -1,0 +1,8 @@
+{
+	"forms": {
+		"Home": {
+			"timeStamp": "2025-11-12T09:12:32Z",
+			"destination": "detailScreen"
+		}
+	}
+}

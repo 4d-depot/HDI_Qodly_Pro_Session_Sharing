@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE base SYSTEM "http://www.4d.com/dtd/2007/base.dtd" >
+<base name="warehouse_locator" uuid="884C29FD7A5D4E0388AE423CC392EE82" collation_locale="en">
+	<schema name="DEFAULT_SCHEMA"/>
+	<table name="WareHouse" uuid="92378D59DB194B518C28704574731AC4" id="1">
+		<field name="ID" uuid="524E3241BDA7473794B391D8AE31CD07" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="name" uuid="6B07FA8499914C55965A74FB580114A9" type="10" limiting_length="255" id="2"/>
+		<field name="street" uuid="4D39C8CB02464691B02FF9614B563BB6" type="10" limiting_length="255" id="3"/>
+		<field name="longitude" uuid="BBD4B977B72542908715EC059F245093" type="6" id="4"/>
+		<field name="latitude" uuid="143F55A677B24368B3A082958B2F3BD3" type="6" id="5"/>
+		<field name="category" uuid="6D5BBA49F46D4EDB8B10BCA2371AB57F" type="10" limiting_length="255" id="6"/>
+		<field name="capacity" uuid="186E8CB32DBF486BA3BDE41EDFA96F59" type="3" id="7"/>
+		<field name="rating" uuid="AD609AB2217C4161A6A9D96EDB47E477" type="10" limiting_length="255" id="8"/>
+		<primary_key field_name="ID" field_uuid="524E3241BDA7473794B391D8AE31CD07"/>
+	</table>
+	<index kind="regular" unique_keys="true" uuid="0A86F667B1BC403B9E2195A6AA88E40C" type="7">
+		<field_ref uuid="524E3241BDA7473794B391D8AE31CD07" name="ID">
+			<table_ref uuid="92378D59DB194B518C28704574731AC4" name="WareHouse"/>
+		</field_ref>
+	</index>
+	<base_extra>
+		<journal_file journal_file_enabled="true"/>
+	</base_extra>
+</base>

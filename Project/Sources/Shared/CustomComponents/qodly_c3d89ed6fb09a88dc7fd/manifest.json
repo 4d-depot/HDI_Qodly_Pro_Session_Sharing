@@ -1,0 +1,12 @@
+{
+  "name": "qodly_rating",
+  "version": "0.3.0",
+  "scope": "qodly_c3d89ed6fb09a88dc7fd",
+  "author": {
+    "name": "Qodly Team",
+    "email": "contact@qodly.com",
+    "url": "https://qodly.com"
+  },
+  "module": "components",
+  "remoteEntryFileName": "components.js"
+}

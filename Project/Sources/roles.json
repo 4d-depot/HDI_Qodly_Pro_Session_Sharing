@@ -1,0 +1,40 @@
+{
+	"forceLogin": false,
+	"restrictedByDefault": false,
+	"permissions": {
+		"allowed": [
+			{
+				"applyTo": "ds",
+				"type": "datastore",
+				"read": [
+					"guest",
+					"all"
+				],
+				"create": [
+					"guest",
+					"all"
+				],
+				"update": [
+					"guest",
+					"all"
+				],
+				"drop": [
+					"guest",
+					"all"
+				],
+				"execute": [
+					"guest",
+					"all"
+				]
+			}
+		]
+	},
+	"privileges": [
+		{
+			"id": "iVC439bjZaWJufuo3swnzb",
+			"privilege": "all",
+			"includes": []
+		}
+	],
+	"roles": []
+}

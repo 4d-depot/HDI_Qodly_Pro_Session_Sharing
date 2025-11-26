@@ -1,0 +1,242 @@
+[
+  {
+    "name": "Centre Logistique Atlantique",
+    "street": "12 Rue des Frères Lumière, Nantes",
+    "latitude": 47.216,
+    "longitude": -1.552,
+    "category": "Logistics Park",
+    "capacity": 25000
+  },
+  {
+    "name": "Dépôt Estuaire",
+    "street": "4 Avenue du Port, Le Havre",
+    "latitude": 49.4939,
+    "longitude": 0.1079,
+    "category": "Depot",
+    "capacity": 12000
+  },
+  {
+    "name": "Base Logistique Rhône",
+    "street": "22 Rue de la Chimie, Lyon",
+    "latitude": 45.7578,
+    "longitude": 4.832,
+    "category": "Distribution Center",
+    "capacity": 18000
+  },
+  {
+    "name": "Entrepôt Sud Provence",
+    "street": "7 Chemin des Vignes, Marseille",
+    "latitude": 43.2965,
+    "longitude": 5.3698,
+    "category": "Warehouse",
+    "capacity": 30000
+  },
+  {
+    "name": "Dépôt du Nord",
+    "street": "15 Rue de l’Avenir, Lille",
+    "latitude": 50.6292,
+    "longitude": 3.0573,
+    "category": "Depot",
+    "capacity": 14000
+  },
+  {
+    "name": "Plateforme Garonne",
+    "street": "18 Quai de Paludate, Bordeaux",
+    "latitude": 44.8378,
+    "longitude": -0.5792,
+    "category": "Logistics Park",
+    "capacity": 26000
+  },
+  {
+    "name": "Zone Logistique Alpilles",
+    "street": "Route des Pins, Arles",
+    "latitude": 43.6766,
+    "longitude": 4.6278,
+    "category": "Warehouse",
+    "capacity": 15000
+  },
+  {
+    "name": "Stockage du Parc",
+    "street": "9 Rue du Parc Industriel, Orléans",
+    "latitude": 47.9029,
+    "longitude": 1.9093,
+    "category": "Warehouse",
+    "capacity": 21000
+  },
+  {
+    "name": "Entrepôt de la Plaine",
+    "street": "Avenue de la Liberté, Montpellier",
+    "latitude": 43.6119,
+    "longitude": 3.8772,
+    "category": "Distribution Center",
+    "capacity": 17500
+  },
+  {
+    "name": "Centre Logistique du Val",
+    "street": "Rue du Moulin Vert, Dijon",
+    "latitude": 47.322,
+    "longitude": 5.0415,
+    "category": "Logistics Park",
+    "capacity": 20000
+  },
+  {
+    "name": "Parc Industriel Atlantica",
+    "street": "Rue du Port Sec, La Rochelle",
+    "latitude": 46.1603,
+    "longitude": -1.1511,
+    "category": "Warehouse",
+    "capacity": 24000
+  },
+  {
+    "name": "Dépôt Métropole",
+    "street": "Boulevard des Artisans, Reims",
+    "latitude": 49.2583,
+    "longitude": 4.0317,
+    "category": "Depot",
+    "capacity": 13000
+  },
+  {
+    "name": "Centre Logistique Horizon",
+    "street": "Chemin du Lac, Annecy",
+    "latitude": 45.8992,
+    "longitude": 6.1294,
+    "category": "Warehouse",
+    "capacity": 19000
+  },
+  {
+    "name": "Entrepôt des Arcs",
+    "street": "Rue des Peupliers, Clermont-Ferrand",
+    "latitude": 45.7772,
+    "longitude": 3.087,
+    "category": "Distribution Center",
+    "capacity": 22000
+  },
+  {
+    "name": "Dépôt Rive Gauche",
+    "street": "Boulevard Victor Hugo, Paris",
+    "latitude": 48.8566,
+    "longitude": 2.3522,
+    "category": "Depot",
+    "capacity": 16000
+  },
+  {
+    "name": "Entrepôt Loire & Sologne",
+    "street": "Avenue du Parc, Blois",
+    "latitude": 47.5944,
+    "longitude": 1.328,
+    "category": "Warehouse",
+    "capacity": 18500
+  },
+  {
+    "name": "Plateforme du Jura",
+    "street": "Rue du Champ Long, Besançon",
+    "latitude": 47.2378,
+    "longitude": 6.0241,
+    "category": "Distribution Center",
+    "capacity": 17000
+  },
+  {
+    "name": "Stockage de la Côte",
+    "street": "Rue des Orangers, Nice",
+    "latitude": 43.7102,
+    "longitude": 7.262,
+    "category": "Warehouse",
+    "capacity": 14500
+  },
+  {
+    "name": "Entrepôt Champagne",
+    "street": "Rue de la Coopérative, Épernay",
+    "latitude": 49.0405,
+    "longitude": 3.9589,
+    "category": "Depot",
+    "capacity": 11000
+  },
+  {
+    "name": "Centre Logistique Picardie",
+    "street": "Rue des Tilleuls, Amiens",
+    "latitude": 49.8941,
+    "longitude": 2.2958,
+    "category": "Logistics Park",
+    "capacity": 21000
+  },
+  {
+    "name": "Dépôt Monts du Forez",
+    "street": "Chemin des Vergers, Saint-Étienne",
+    "latitude": 45.4397,
+    "longitude": 4.3872,
+    "category": "Depot",
+    "capacity": 12500
+  },
+  {
+    "name": "Plateforme Gascogne",
+    "street": "Rue de l’Industrie, Pau",
+    "latitude": 43.2951,
+    "longitude": -0.3708,
+    "category": "Distribution Center",
+    "capacity": 23000
+  },
+  {
+    "name": "Entrepôt du Centre",
+    "street": "Boulevard Jean Moulin, Tours",
+    "latitude": 47.3941,
+    "longitude": 0.6848,
+    "category": "Warehouse",
+    "capacity": 19500
+  },
+  {
+    "name": "Zone Logistique Vosges",
+    "street": "Route de Nancy, Épinal",
+    "latitude": 48.1724,
+    "longitude": 6.4474,
+    "category": "Logistics Park",
+    "capacity": 20500
+  },
+  {
+    "name": "Stockage Atlantique Ouest",
+    "street": "Rue du Port, Brest",
+    "latitude": 48.3904,
+    "longitude": -4.4861,
+    "category": "Warehouse",
+    "capacity": 17500
+  },
+  {
+    "name": "Entrepôt du Midi",
+    "street": "Rue des Oliviers, Perpignan",
+    "latitude": 42.6887,
+    "longitude": 2.8948,
+    "category": "Depot",
+    "capacity": 12000
+  },
+  {
+    "name": "Centre Logistique Ardennes",
+    "street": "Rue des Prés, Charleville-Mézières",
+    "latitude": 49.7716,
+    "longitude": 4.7209,
+    "category": "Logistics Park",
+    "capacity": 16000
+  },
+  {
+    "name": "Plateforme Bourguignonne",
+    "street": "Chemin de la Gare, Mâcon",
+    "latitude": 46.3067,
+    "longitude": 4.8333,
+    "category": "Distribution Center",
+    "capacity": 20000
+  },
+  {
+    "name": "Dépôt Est France",
+    "street": "Rue du Marché, Metz",
+    "latitude": 49.1193,
+    "longitude": 6.1757,
+    "category": "Depot",
+    "capacity": 15500
+  },
+  {
+    "name": "Entrepôt du Léman",
+    "street": "Avenue des Alpes, Thonon-les-Bains",
+    "latitude": 46.3723,
+    "longitude": 6.4803,
+    "category": "Warehouse",
+    "capacity": 19000
+  }
+]

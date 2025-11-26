@@ -1,0 +1,19 @@
+{
+	"tables": {
+		"WareHouse": {
+			"color": {
+				"red": 255,
+				"green": 255,
+				"blue": 255,
+				"alpha": 0
+			},
+			"coordinates": {
+				"left": 153.53515625,
+				"top": 59.83203125,
+				"width": 246.04296875,
+				"height": 237.4921875
+			},
+			"displayable_fields_count": 9
+		}
+	}
+}

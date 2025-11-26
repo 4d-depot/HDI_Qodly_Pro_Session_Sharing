@@ -1,0 +1,56 @@
+[
+	{
+		"codeDescriptorWatches": [
+			{
+				"path": "[class]/WareHouse/getWarehouseById",
+				"watches": [
+					{
+						"type": 66,
+						"formula": "$index"
+					},
+					{
+						"type": 66,
+						"formula": "$warehouse",
+						"expanded": true
+					},
+					{
+						"type": 66,
+						"formula": "$id"
+					}
+				]
+			},
+			{
+				"path": "[class]/WareHouse/rate",
+				"watches": [
+					{
+						"type": 66,
+						"formula": "$rating"
+					},
+					{
+						"type": 66,
+						"formula": "$id"
+					}
+				]
+			},
+			{
+				"path": "[projectForm]/Home/warehouseDetails",
+				"watches": [
+					{
+						"type": 66,
+						"formula": "$context.rateWarehouse",
+						"expanded": true
+					}
+				]
+			},
+			{
+				"path": "[projectForm]/Home/warehouseList",
+				"watches": [
+					{
+						"type": 66,
+						"formula": "Form:C1466.WareHouse.ID"
+					}
+				]
+			}
+		]
+	}
+]
