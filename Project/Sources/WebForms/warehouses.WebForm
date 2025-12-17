@@ -56,7 +56,12 @@
 			}
 		],
 		"styles": [],
-		"states": []
+		"states": [
+			{
+				"label": "new",
+				"id": "1TfqYR4jHKzmAkW1jfHPPH"
+			}
+		]
 	},
 	"components": {
 		"ROOT": {
@@ -498,6 +503,7 @@
 			"nodes": [
 				"GeGNZ2VEZG",
 				"2ZQ39Mqu7u",
+				"fwrM4DeKlG",
 				"FjZkidLgEI"
 			],
 			"linkedNodes": {}
@@ -625,7 +631,78 @@
 			},
 			"displayName": "Text",
 			"custom": {
-				"__t": {}
+				"__t": {
+					"fr": {
+						"doc": []
+					}
+				},
+				"states:1TfqYR4jHKzmAkW1jfHPPH": {
+					"style": {
+						"color": "#2c1a1cff"
+					}
+				},
+				"states:1TfqYR4jHKzmAkW1jfHPPH:i18n:fr": {
+					"doc": [
+						{
+							"type": "paragraph",
+							"children": [
+								{
+									"text": ""
+								},
+								{
+									"type": "datasource",
+									"datasource": "warehouse.capacity",
+									"children": [
+										{
+											"text": "Capacity",
+											"bold": false,
+											"italic": false,
+											"underlined": false,
+											"strikethrough": false
+										}
+									],
+									"dsType": "word",
+									"format": ""
+								},
+								{
+									"text": " salue bro"
+								}
+							]
+						}
+					],
+					"datasource": "warehouse.capacity"
+				},
+				"i18n:fr": {
+					"doc": [
+						{
+							"type": "paragraph",
+							"children": [
+								{
+									"text": ""
+								},
+								{
+									"type": "datasource",
+									"datasource": "warehouse.capacity",
+									"children": [
+										{
+											"text": "Capacity",
+											"bold": false,
+											"italic": false,
+											"underlined": false,
+											"strikethrough": false
+										}
+									],
+									"dsType": "word",
+									"format": ""
+								},
+								{
+									"text": " salue"
+								}
+							]
+						}
+					],
+					"datasource": "warehouse.capacity"
+				}
 			},
 			"parent": "PVWeG501MV",
 			"hidden": false,
@@ -904,6 +981,75 @@
 				"__t": {}
 			},
 			"parent": "1_iL422_6-",
+			"hidden": false,
+			"nodes": [],
+			"linkedNodes": {}
+		},
+		"fwrM4DeKlG": {
+			"type": {
+				"resolvedName": "Text"
+			},
+			"isCanvas": false,
+			"props": {
+				"events": [],
+				"iterableChild": true,
+				"doc": [
+					{
+						"type": "paragraph",
+						"children": [
+							{
+								"text": "Write your ",
+								"bold": false,
+								"italic": false,
+								"underlined": false,
+								"strikethrough": false
+							},
+							{
+								"type": "i18n",
+								"children": [
+									{
+										"bold": false,
+										"italic": false,
+										"underlined": false,
+										"strikethrough": false,
+										"text": "text here"
+									}
+								],
+								"__i18n": "coolio",
+								"id": 1764842646026,
+								"__baseValue": "text here"
+							},
+							{
+								"text": ""
+							}
+						]
+					}
+				],
+				"datasource": ""
+			},
+			"displayName": "Text",
+			"custom": {
+				"__t": {
+					"doc": [
+						{
+							"children": [
+								null,
+								{
+									"children": [
+										{
+											"text": {
+												"key": "coolio",
+												"default": "text here"
+											}
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			},
+			"parent": "PVWeG501MV",
 			"hidden": false,
 			"nodes": [],
 			"linkedNodes": {}

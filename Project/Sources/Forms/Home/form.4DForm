@@ -38,9 +38,9 @@
 			"objects": {
 				"warehouseList": {
 					"type": "listbox",
-					"left": 48,
+					"left": 59,
 					"top": 19,
-					"width": 197,
+					"width": 379,
 					"height": 618,
 					"events": [
 						"onLoad",
@@ -68,12 +68,25 @@
 							},
 							"dataSource": "This:C1470.name",
 							"width": 180
+						},
+						{
+							"header": {
+								"name": "Rating",
+								"text": "Rating"
+							},
+							"name": "Column2",
+							"dataSource": "This:C1470.starRating",
+							"footer": {
+								"name": "Footer2"
+							},
+							"width": 182,
+							"dataSourceTypeHint": "text"
 						}
 					]
 				},
 				"warehouseDetails": {
 					"type": "webArea",
-					"left": 276,
+					"left": 458,
 					"top": 19,
 					"width": 808,
 					"height": 618,
@@ -84,11 +97,23 @@
 					],
 					"webEngine": "embedded",
 					"methodsAccessibility": "all"
+				},
+				"Button": {
+					"type": "button",
+					"text": "Inspect",
+					"top": 663,
+					"left": 458,
+					"width": 150,
+					"height": 36,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/Button.4dm"
 				}
 			}
 		}
 	],
-	"geometryStamp": 37,
+	"geometryStamp": 52,
 	"method": "method.4dm",
 	"editor": {
 		"activeView": "View 1",

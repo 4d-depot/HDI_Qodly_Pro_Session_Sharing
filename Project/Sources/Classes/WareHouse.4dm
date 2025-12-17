@@ -19,6 +19,9 @@ exposed Function rate($id : Real; $rating : Text)
 	
 	$warehouse.save()
 	
+	Form:C1466.warehouses:=ds:C1482.WareHouse.all()
+	
 	return $warehouse
+	
 	
 	

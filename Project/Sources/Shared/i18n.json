@@ -1,7 +1,11 @@
 {
 	"keys": {},
 	"userLang": {
-		"primary": "",
-		"supported": []
+		"primary": "fr",
+		"supported": [
+			{
+				"isocode": "fr"
+			}
+		]
 	}
 }

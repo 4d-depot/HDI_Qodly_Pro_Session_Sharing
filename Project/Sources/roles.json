@@ -1,38 +1,35 @@
 {
-	"forceLogin": false,
-	"restrictedByDefault": false,
+	"forceLogin": true,
+	"restrictedByDefault": true,
 	"permissions": {
 		"allowed": [
 			{
-				"applyTo": "ds",
-				"type": "datastore",
+				"applyTo": "WareHouse",
+				"type": "dataclass",
 				"read": [
-					"guest",
-					"all"
-				],
-				"create": [
-					"guest",
-					"all"
-				],
-				"update": [
-					"guest",
-					"all"
-				],
-				"drop": [
-					"guest",
-					"all"
-				],
+					"viewDetails"
+				]
+			},
+			{
+				"applyTo": "WareHouse.getWarehouseById",
+				"type": "method",
 				"execute": [
-					"guest",
-					"all"
+					"viewDetails"
+				]
+			},
+			{
+				"applyTo": "WareHouse.rate",
+				"type": "method",
+				"execute": [
+					"viewDetails"
 				]
 			}
 		]
 	},
 	"privileges": [
 		{
-			"id": "iVC439bjZaWJufuo3swnzb",
-			"privilege": "all",
+			"id": "3aPkhNK6RBYxkRXY1nwYTe",
+			"privilege": "viewDetails",
 			"includes": []
 		}
 	],
