@@ -1,4 +1,4 @@
-# HDI_Qodly_Pro_Session
+# HDI_Qodly_Pro_Session_Sharing
 
 Find more information on the [blog post](https://blog.4d.com/localize-your-qodly-pages-a-practical-guide/?preview_id=66421&post_format=standard&_thumbnail_id=66475).
 
