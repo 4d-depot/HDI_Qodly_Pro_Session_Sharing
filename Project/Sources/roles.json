@@ -16,13 +16,6 @@
 				"execute": [
 					"viewDetails"
 				]
-			},
-			{
-				"applyTo": "WareHouse.rate",
-				"type": "method",
-				"execute": [
-					"viewDetails"
-				]
 			}
 		]
 	},

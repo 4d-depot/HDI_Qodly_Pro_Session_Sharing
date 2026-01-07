@@ -1,10 +1,25 @@
 {
 	"methods": {
-		"generateData": {
-			"timeStamp": "2025-11-11T15:42:16Z"
+		"authentify": {
+			"timeStamp": "2026-01-07T14:50:47Z",
+			"attributes": {
+				"executedOnServer": true
+			}
 		},
-		"getStars": {
+		"generateData": {
+			"timeStamp": "2026-01-07T14:49:06Z"
+		},
+		"getOTP": {
+			"timeStamp": "2026-01-07T14:15:28Z",
+			"attributes": {
+				"executedOnServer": true
+			}
+		},
+		"(getStars)": {
 			"timeStamp": "2025-12-12T11:10:25Z"
+		},
+		"(generateData)": {
+			"timeStamp": "2025-11-11T15:42:16Z"
 		}
 	}
 }

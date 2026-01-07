@@ -503,7 +503,6 @@
 			"nodes": [
 				"GeGNZ2VEZG",
 				"2ZQ39Mqu7u",
-				"fwrM4DeKlG",
 				"FjZkidLgEI"
 			],
 			"linkedNodes": {}
@@ -981,75 +980,6 @@
 				"__t": {}
 			},
 			"parent": "1_iL422_6-",
-			"hidden": false,
-			"nodes": [],
-			"linkedNodes": {}
-		},
-		"fwrM4DeKlG": {
-			"type": {
-				"resolvedName": "Text"
-			},
-			"isCanvas": false,
-			"props": {
-				"events": [],
-				"iterableChild": true,
-				"doc": [
-					{
-						"type": "paragraph",
-						"children": [
-							{
-								"text": "Write your ",
-								"bold": false,
-								"italic": false,
-								"underlined": false,
-								"strikethrough": false
-							},
-							{
-								"type": "i18n",
-								"children": [
-									{
-										"bold": false,
-										"italic": false,
-										"underlined": false,
-										"strikethrough": false,
-										"text": "text here"
-									}
-								],
-								"__i18n": "coolio",
-								"id": 1764842646026,
-								"__baseValue": "text here"
-							},
-							{
-								"text": ""
-							}
-						]
-					}
-				],
-				"datasource": ""
-			},
-			"displayName": "Text",
-			"custom": {
-				"__t": {
-					"doc": [
-						{
-							"children": [
-								null,
-								{
-									"children": [
-										{
-											"text": {
-												"key": "coolio",
-												"default": "text here"
-											}
-										}
-									]
-								}
-							]
-						}
-					]
-				}
-			},
-			"parent": "PVWeG501MV",
 			"hidden": false,
 			"nodes": [],
 			"linkedNodes": {}

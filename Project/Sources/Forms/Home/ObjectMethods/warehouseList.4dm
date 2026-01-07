@@ -7,7 +7,6 @@ Case of
 		
 		var $result : Variant
 		
-		
 		WA EXECUTE JAVASCRIPT FUNCTION:C1043(*; "warehouseDetails"; "Qodly.setSource"; $result; "warehouseId"; Form:C1466.WareHouse.ID)
 		
 End case 
