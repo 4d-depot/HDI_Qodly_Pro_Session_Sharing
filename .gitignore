@@ -8,10 +8,11 @@
 #--------------------------------
 # Ignore data file
 #--------------------------------
-#[dD][aA][tT][aA]/
+[dD][aA][tT][aA]/
 *.journal
 *.4DIndx
 *.Match
+*.4DD
 
 #--------------------------------
 # Ignore derived data
@@ -38,6 +39,7 @@ Settings/
 *symbols.txt
 ehthumbs.db
 Thumbs.db
+.DS_Store
 
 #--------------------------------
 # Added by user
